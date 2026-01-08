@@ -1,0 +1,91 @@
+body{
+    background-color: antiquewhite;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.sotta{
+    background-color: white;
+    padding:20px;;
+    height:380px;
+    width:300px;
+    
+    
+
+}
+.perfume{
+     font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #9a9a9a;
+}
+.buttons{
+    border:1px solid black;
+    background-color: green;
+    color:beige;
+    width:283px;
+    height:43px;
+    border-radius: 10px;
+    font-size:medium;
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    
+    font-size: medium;
+    cursor: pointer;
+}
+.content{
+    color: gray;
+}
+.addtocart img{
+    
+    height:30px;
+    
+}
+.cost{
+    color:green;
+    font-size:xx-large;
+    
+}
+.cost del{
+    color: black;
+    font-size:medium
+}
+.buttons:hover{
+    background-color: darkgreen;
+}
+
+
+
+
+@media (min-width:768px){
+   
+    .mains{
+        display: flex;
+        flex-direction: row;
+        width: 600px;
+        align-items: center;
+    justify-content: center;
+    }
+
+    .mains img{
+        
+        width: 75%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .sotta{
+        width: 50%;
+        padding: 30px;
+    }
+    .addtocart img{
+    width: 10px;
+    height:30px;
+    
+}
+}
